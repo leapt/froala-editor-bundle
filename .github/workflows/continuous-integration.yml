@@ -29,7 +29,7 @@ jobs:
           - '8.6'
         symfony-version:
           - '7.4.*'
-          - '8.1.*'
+          - '8.2.*'
         dependency-versions:
           - highest
         include:
@@ -37,7 +37,7 @@ jobs:
             symfony-version: '6.4.*'
             dependency-versions: highest
           - php-version: '8.5'
-            symfony-version: '8.2.*@dev'
+            symfony-version: '8.3.*@dev'
             dependency-versions: highest
             continue-on-error: true
           - php-version: '8.4'
@@ -52,7 +52,7 @@ jobs:
           fetch-depth: 2
 
       - name: Install PHP with pcov
-        uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # 2.40.0
+        uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # 2.41.0
         with:
           coverage: pcov
           php-version: ${{ matrix.php-version }}
